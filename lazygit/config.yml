@@ -1,0 +1,15 @@
+keybinding:
+  universal:
+    pushFiles: '<c-z>'
+os:
+  editPreset: 'nvim'
+gui:
+  # One of 'auto' (default) | 'en' | 'zh-CN' | 'zh-TW' | 'pl' | 'nl' | 'ja' | 'ko' | 'ru'
+  language: 'en'
+  # 'auto' falls back to 'classic' under herdr (TERM_PROGRAM=herdr), whose lines
+  # don't join the commit circles. WezTerm nightly draws the 'detailed' symbols.
+  commitGraphStyle: detailed
+git:
+  diffRenderers:
+    - colorArg: always
+      command: delta --dark --paging=never

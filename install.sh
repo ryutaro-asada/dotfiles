@@ -25,4 +25,7 @@ link wezterm ~/.config/wezterm
 # Only the config file: ~/.config/herdr also holds sockets, logs and session state.
 link herdr/config.toml ~/.config/herdr/config.toml
 link git/config ~/.config/git/config
+# lazygit reads ~/Library/Application Support/lazygit on macOS (no XDG_CONFIG_HOME). Only the
+# config file: that directory also holds state.yml and cached PR data.
+link lazygit/config.yml "$HOME/Library/Application Support/lazygit/config.yml"
 link zsh/.zshrc ~/.zshrc
