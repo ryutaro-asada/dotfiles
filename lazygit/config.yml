@@ -9,6 +9,12 @@ gui:
   # 'auto' falls back to 'classic' under herdr (TERM_PROGRAM=herdr), whose lines
   # don't join the commit circles. WezTerm nightly draws the 'detailed' symbols.
   commitGraphStyle: detailed
+  theme:
+    # Colors come from a hash of the author name. Merges done on github.com use the
+    # GitHub profile name, so pin both spellings of mine to one color.
+    authorColors:
+      'ryutaro-asada': '#56d364'
+      'Ryutaro_asada': '#56d364'
 git:
   diffRenderers:
     - colorArg: always
