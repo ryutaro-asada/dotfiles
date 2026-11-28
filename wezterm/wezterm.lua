@@ -2,7 +2,13 @@ local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 
 -- Appearance
-config.color_scheme = "GitHub Dark"
+-- GitHub Dark with readable grays: its default text (#8b949e) and bright black
+-- (#4d4d4d, 2.2:1 on the background) are too dim.
+local scheme = wezterm.color.get_builtin_schemes()["GitHub Dark"]
+scheme.foreground = "#c9d1d9"
+scheme.brights[1] = "#8b949e"
+config.color_schemes = { ["GitHub Dark Readable"] = scheme }
+config.color_scheme = "GitHub Dark Readable"
 config.font = wezterm.font_with_fallback({
 	"JetBrains Mono",
 	"Hiragino Kaku Gothic ProN",
