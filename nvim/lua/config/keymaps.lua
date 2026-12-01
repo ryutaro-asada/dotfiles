@@ -143,10 +143,6 @@ vim.keymap.set('n', "<leader>sm", "<cmd>Telescope terraform_doc full_name=hashic
   { desc = '[S]earch Terrafor[M]' })
 
 -- ===========================
--- Copilot keymaps: see lua/lsp/copilot.lua
--- ===========================
-
--- ===========================
 -- Git linker keymaps
 -- ===========================
 

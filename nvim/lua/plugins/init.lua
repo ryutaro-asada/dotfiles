@@ -50,29 +50,6 @@ return {
     },
   },
 
-  -- ===========================
-  -- AI: GitHub Copilot
-  -- ===========================
-  -- Inline completion (ghost text) uses Neovim 0.12's built-in vim.lsp.inline_completion
-  -- with copilot-language-server (see lua/lsp/copilot.lua). sidekick.nvim adds Copilot's
-  -- Next Edit Suggestions (NES). NES is disabled by default because it also surfaces
-  -- suggestions in normal mode; toggle it on per-session with <leader>an when wanted.
-  {
-    'folke/sidekick.nvim',
-    lazy = false, -- must be set up before Copilot attaches to hook its status handler
-    opts = {
-      nes = { enabled = false },
-    },
-    keys = {
-      {
-        '<leader>an',
-        function() require('sidekick.nes').toggle() end,
-        desc = 'Toggle Next Edit Suggestions',
-      },
-    },
-  },
-
-
   {
     -- Adds git related signs to the gutter, as well as utilities for managing changes
     'lewis6991/gitsigns.nvim',
