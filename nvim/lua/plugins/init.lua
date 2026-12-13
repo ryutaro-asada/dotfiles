@@ -205,6 +205,10 @@ return {
     "scottmckendry/cyberdream.nvim",
     lazy = false,
     priority = 1000,
+    opts = {
+      -- The default comment grey (#7b8496) is too dim on the #16181a background.
+      highlights = { Comment = { fg = "#a8b1c2" } },
+    },
   },
 
   {
