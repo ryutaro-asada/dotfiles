@@ -1,0 +1,26 @@
+# The syntax is "key = value". The whitespace around the
+# equals doesn't matter.
+background = 282c34
+foreground = ffffff
+# Comments start with a `#` and are only valid on their own line.
+# Blank lines are ignored!
+# keybind = 'ctrl+b>n=new_window'
+# keybind = ctrl+b>n=new_window
+# keybind = alt+left=unbind
+# keybind = alt+right=unbind
+# keybind = alt+b=esc:b
+# keybind = alt+f=esc:f
+#
+keybind = alt+b=esc:b
+keybind = alt+f=esc:f
+# Alt+dを削除コマンドとして設定
+keybind = alt+d=esc:d
+# theme = Aurora
+theme = GitHub Dark
+keybind = global:f12=toggle_quick_terminal
+font-feature = -calt
+font-feature = -dlig
+
+# macOSでAltキーをMetaキーとして扱う
+macos-option-as-alt = true
+keybind = cmd+d=unbind

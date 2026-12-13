@@ -22,6 +22,7 @@ link() {
 
 link nvim ~/.config/nvim
 link wezterm ~/.config/wezterm
+link ghostty/config ~/.config/ghostty/config
 # Only the config file: ~/.config/herdr also holds sockets, logs and session state.
 link herdr/config.toml ~/.config/herdr/config.toml
 link git/config ~/.config/git/config
