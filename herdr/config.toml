@@ -21,3 +21,6 @@ key = "prefix+t"
 type = "plugin_action"
 command = "ryutaroasada.translate.translate"
 description = "translate selection"
+
+[experimental]
+kitty_graphics = true
